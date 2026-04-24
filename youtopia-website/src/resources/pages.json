@@ -1,0 +1,33 @@
+{
+    "websites":[
+        {
+            "name": "Home",
+            "link": "/"
+        },
+        {
+            "name": "Besuchen",
+            "link": "/ausstellungsort"
+        },
+        {
+            "name": "Die Ausstellung",
+            "link": "/ausstellung"
+        },
+        {
+            "name": "Youtopia",
+            "link": "/youtopia"
+        },
+        {
+            "name": "Über uns",
+            "link": "/about"
+        },
+        {
+            "name": "Kontakt",
+            "link": "/kontakt"
+        },
+        {
+            "name": "Presse",
+            "link": "/presse"
+        }
+    ]
+}
+    

@@ -1,0 +1,104 @@
+.home {
+    position: relative;
+    min-width: 100%;
+    /* min-height: 60vh; */
+    height: 93vh;
+    min-height: fit-content;
+    /* background-color: #000000; */
+}
+
+.scroll {
+    position: relative;
+    /* min-width: 100%;
+    min-height: 100vh; */
+    /* height: 100vh; */
+    /* background-color: aquamarine; */
+}
+
+.scroll_parent {
+    display: flex;
+}
+
+.left_side {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    /* height: 70vh; */
+    background-color: white;
+}
+
+.right_side {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    /* height: 70vh; */
+    background-color: black;
+}
+
+.title {
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    font-size: calc(0.4rem + 1.5vw); /* header */
+    letter-spacing: -0.3px;
+    color: #000000;
+    text-transform: uppercase;
+    opacity: 1;
+    margin-bottom: 1vh;
+    margin-left: 35px;
+}
+
+.text{
+    font-family: StudioFeixenSans;
+    font-weight: 400;
+    font-size: calc(0.07rem + 0.8vw); /* header */
+    letter-spacing: -0.3px;
+    color: #000000;
+    opacity: 1;
+}
+
+.title_alternate {
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    font-size: calc(0.4rem + 1.5vw); /* header */
+    letter-spacing: -0.3px;
+    color: white;
+    text-transform: uppercase;
+    opacity: 1;
+    margin-bottom: 1vh;
+    margin-left: 35px;
+}
+
+.text_alternate {
+    font-family: StudioFeixenSans;
+    font-weight: 400;
+    font-size: calc(0.07rem + 0.8vw); /* header */
+    letter-spacing: -0.3px;
+    color: white;
+    opacity: 1;
+}
+
+@media (max-width: 1500px) {
+    
+}
+
+@media (max-width: 768px) {
+    .home {
+        height: 96vh;
+    }
+
+    .scroll_parent{
+        flex-direction: column;
+    }
+
+    .left_side {
+        width: 100%;
+        height: 170vw;
+        min-height: fit-content;
+    }
+
+    .right_side {
+        width: 100%;
+        height: 210vw;
+    }
+
+}

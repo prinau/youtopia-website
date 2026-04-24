@@ -1,0 +1,37 @@
+{
+    "websites":[
+        {
+            "name": "Home",
+            "link": "/"
+        },
+        {
+            "name": "Termine",
+            "link": "/termine"
+        },
+        {
+            "name": "Ausstellung",
+            "link": "/ausstellung"
+        },
+        {
+            "name": "Interaktivität",
+            "link": "/interaktivitaet"
+        },
+        {
+            "name": "Austellungsort",
+            "link": "/ausstellungsort"
+        },
+        {
+            "name": "Über uns",
+            "link": "/about"
+        },
+        {
+            "name": "Presse",
+            "link": "/presse"
+        },
+        {
+            "name": "Kontakt",
+            "link": "/kontakt"
+        }
+    ]
+}
+    

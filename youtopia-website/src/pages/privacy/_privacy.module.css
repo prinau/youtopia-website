@@ -1,0 +1,93 @@
+.parent {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+.image {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    /* margin-top: -24vh; */
+    z-index: -1;
+}
+
+.container {
+    position: relative;
+    margin-left: 35px;
+    margin-top: 180px;
+    margin-bottom: 10vh;
+    /* height: 100vh; */
+}
+
+.header {
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    font-size: 50px;
+    letter-spacing: -0.3px;
+    color: #000000;
+    text-transform: uppercase;
+    opacity: 1;
+    margin-bottom: 30px; 
+    line-height: 1;
+}
+
+.content_text{
+    font-family: StudioFeixenSans;
+    font-weight: 400;
+    /* font-size: calc(0.07rem + 0.8vw); header */
+    letter-spacing: -0.3px;
+    color: #000000;
+    /* text-transform: uppercase; */
+    opacity: 1;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.content_text_head {
+    width: 50%;
+}
+
+.content_header {
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    font-size: 30px;
+    letter-spacing: -0.3px;
+    color: #000000;
+    text-transform: uppercase;
+    opacity: 1;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    line-height: 1;
+}
+
+.star {
+    margin-right: 10px;
+}
+
+.br {
+    margin-bottom: 2vh;
+}
+
+@media (max-width: 768px) {
+    .header {
+        font-size: 30px;
+    }
+
+    .content_text_head {
+        width: 100%;
+    }
+
+    .content_text {
+        font-size: 14px;
+        width: 80%;
+    }
+    .content_header {
+        font-size: 20px;
+    }
+    
+    .container {
+        margin-top: 150px;
+    }
+}

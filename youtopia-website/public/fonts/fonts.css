@@ -1,0 +1,42 @@
+@font-face {
+    font-family: StudioFeixenSans;
+    src: url(../fonts/StudioFeixenSans-Regular.otf);
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: StudioFeixenSans;
+    src: url(../fonts/StudioFeixenSans-Bold.otf);
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Studio-Feixen-Edgy;
+    src: url(../fonts/StudioFeixenEdgy-Regular.otf) ;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Studio-Feixen-Edgy;
+    src: url(../fonts/StudioFeixenEdgy-Bold.otf);
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: StudioFeixenSerif;
+    /* src: url(../fonts/StudioFeixenSerif-Regular.otf); */
+    src: url(../fonts/StudioFeixenSerif-Book.otf);
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: StudioFeixenSerif;
+    src: url(../fonts/StudioFeixenSerif-Bold.otf);
+    font-weight: 700;
+    font-style: normal;
+}

@@ -1,0 +1,98 @@
+.home {
+    min-width: 100%;
+    height: fit-content;
+    /* height: 90vh; */
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* background-color: pink; */
+}
+
+.scroll {
+    min-width: 100%;
+    /* background-color: blue; */
+    background: none;
+}
+
+.scroll_parent {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.left_side {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    background: none;
+    height: fit-content;
+}
+
+.right_side {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    /* background-color: pink; */
+    left: 50vw;
+    height: fit-content;
+
+}
+
+.intro {
+    width: 100%;
+    height: 25vh;
+    background-color: black;
+}
+
+.city_one {
+    width: 100%;
+    height: fit-content;
+    /* background-color:black; */
+    background: white;
+}
+
+.city_two {
+    width: 100%;
+    height: fit-content;
+    background-color:none;
+}
+
+.city_three {
+    width: 100%;
+    height: fit-content;
+    background-color: black;
+}
+
+.city_four {
+    width: 100%;
+    height: fit-content;
+    background-color: white;
+}
+
+.city_five {
+    width: 100%;
+    height: fit-content;
+    background-color: none;
+}
+
+.next_page {
+    position: relative;
+    width: 100%;
+    height: 25vh;
+    /* background-color:white; */
+}
+
+@media (max-width: 768px) {
+    .scroll_parent {
+        flex-direction: column;
+    }
+
+    .left_side {
+        width: 100%;
+    }
+
+    .right_side {
+        width: 100%;
+        left: 0vw;
+    }
+}

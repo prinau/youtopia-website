@@ -1,0 +1,24 @@
+.text_body {
+    font-family: inherit;
+    font-weight: inherit;
+    font-size: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    opacity: inherit;
+    margin-top: inherit;
+    text-decoration: underline;
+}
+
+.e_mail_link {
+    color: inherit;
+    /* text-decoration: none; */
+}
+
+.e_mail_link:hover {
+    color: #0a58ca;
+}
+
+.mail_symbol {
+    margin-right: 10px;
+    margin-bottom: 1px;
+}

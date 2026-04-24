@@ -1,0 +1,168 @@
+.texts{
+    margin-left: 35px;
+    font-family: StudioFeixenSans;
+    font-weight: 400;
+    min-height: 85vh;
+}
+
+.h1{
+    /* font: normal normal bold 160px/145px Studio Feixen Edgy; */
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    font-size: calc(2rem + 10vw);
+    letter-spacing: 0px;
+    color: #000000;
+    opacity: 1;
+}
+
+.h2 {
+    font-size: calc(1.7rem + 1.5vw);
+    letter-spacing: -0.8px;
+    color: #000000;
+    opacity: 1;
+}
+
+.star{
+    font-size: 40px;
+    letter-spacing: -0.8px;
+    color: #000000;
+    opacity: 1;
+    margin-left: 40px;
+    margin-top: 100px;
+}
+
+.bottom {
+    position: absolute;
+    bottom: 5%;
+}
+
+.head {
+    display: flex;
+    width: 50%;
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    font-size: 30px;
+    letter-spacing: -0.3px;
+    color: white;
+    text-transform: uppercase;
+    opacity: 1;
+    bottom: 0%;
+    margin-left: 50%;
+    background-Color: black;
+}
+
+.head_text {
+    align-self: center;
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: calc(0.3rem + 1.5vw); /* header */
+
+}
+
+.head_line {
+    bottom: 5%;
+    width: 100000px;
+}
+.head_rect {
+
+    width: max-content;
+    height: 100px;
+}
+
+.rotating_logo {
+    position: sticky !important;
+    /* width: 100px;
+    height: 100px; */
+
+    /* needed so sticky works */
+    top: 100px;
+    bottom: 100px;
+    right: 0px;
+    /* align-self: right; */
+    width: max-content;
+    
+
+
+    /* top: 150px;
+    right: 150px; */
+    /* margin-left: auto;
+    margin-right: 150px;
+    margin-top: 50px;
+    left: auto;
+    right: 0px; */
+
+    /* translate: transformX(50%) !important; */
+
+    margin-left: auto;
+
+    z-index: 1000;
+    /* background-color: antiquewhite */
+}
+
+.rotating_logo1 {
+    left: 100px;
+    margin-left: 120px;
+    align-self: right;
+}
+
+.head1 {
+    display: inline-block;
+    position: absolute;
+    min-height: 80vh;
+    min-width: 97vw;
+    z-index: -100;
+}
+
+.header_black {
+      font-family: Studio-Feixen-Edgy;
+      font-weight: 700;
+      font-size: calc(0.3rem + 1.5vw); /* header */
+      letter-spacing: -0.3px;
+      color: #000000;
+      text-transform: uppercase;
+      opacity: 1;
+      margin-top: 1vh;
+      margin-left: 1vw;  
+}
+
+.header_white {
+        font-family: Studio-Feixen-Edgy;
+        font-weight: 700;
+        font-size: calc(0.3rem + 1.5vw);
+        /* font-size: 1vw; */
+        letter-spacing: -0.3px;
+        color:white;
+        text-transform: uppercase;
+        opacity: 1;
+        margin-top: 1vh;
+        margin-left: 1vw;
+}
+
+
+.text_black {
+    font: normal normal normal 20px/27px Studio Feixen Sans;
+    font-family: StudioFeixenSans;
+    font-weight: 400;
+    font-size: calc(0.3rem + 1vw); /* body */
+
+    letter-spacing: 0px;
+    color: black;
+    opacity: 1;
+    margin-left: 35px;
+    margin-top: 2vh;
+    margin-right: 5vh;
+    }
+
+    .text_white {
+        font: normal normal normal 20px/27px Studio Feixen Sans;
+        font-family: StudioFeixenSans;
+        font-weight: 400;
+        font-size: calc(0.3rem + 1vw); /* body */
+    
+        letter-spacing: 0px;
+        color: white;
+        opacity: 1;
+        margin-left: 35px;
+        margin-top: 2vh;
+        margin-right: 5vh;
+    }

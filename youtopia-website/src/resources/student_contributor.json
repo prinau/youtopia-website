@@ -1,0 +1,20 @@
+{
+    "students":[
+        {
+            "subject": "Architektur",
+            "names": [
+                "Alice Chatelard",
+                "Alice Fournier",
+                "Jule R"
+            ]
+        },
+        {
+            "subject": "Architektur",
+            "names": [
+                "Alice Chatelard",
+                "Alice Fournier",
+                "Jule R"
+            ]
+        }
+    ]
+}

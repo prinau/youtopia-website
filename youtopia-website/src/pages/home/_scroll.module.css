@@ -1,0 +1,533 @@
+.scroll {
+    /* min-height: 100vh; */
+    position: relative;
+}
+
+.br{
+    display: block;
+    margin: 10px 0;
+}
+
+.p {
+    margin-top: 100px;
+}
+
+.more_info_button {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
+.row0{
+    display: flex;
+    flex-grow: 1;
+}
+
+.star {
+    position: relative;
+    top: -65px;
+    left: 80px; /* margin-left (35px) + star margin (40px) */
+    width: 5vw;
+    height: 5vw;
+    /* margin-top: 10; */
+}
+
+.timeslot_parent {
+    /* display: flex;
+    flex-direction: row;
+    height: 100%; */
+    /* width: 100%; */
+    display: flex;
+    justify-content: center;
+    height: 20vw;
+    /* height: calc(20vw + 40px); */
+    margin-top: -3vh;
+    padding: 20px;
+}
+
+.yt_video {
+
+    box-sizing: border-box;
+    /* change the width so that it fits the 16:9 video ratio */
+    width: calc(100% * 10 / 15);
+    height: 100%;
+}
+
+.timeslot {
+    width: 50%;
+    background-color: none;
+    height: 18vw;
+    position: relative;
+}
+
+.timeslot_text {
+    text-align: left;
+    font-family: StudioFeixenSerif;
+    font-weight: 400;
+    /* font-size: calc(0.7rem + 2vw); */
+    font-size: 45px;
+    letter-spacing: -0.8px;
+    color: #000000;
+    opacity: 1;
+    margin-right: 80px;
+    width: fit-content;
+    margin-top: -20px;
+    line-height: 1;
+    
+}
+
+.exhibit{
+    width: 50%;
+    background-color: black;
+    height: 18vw;
+    position: relative;
+}
+
+.row1{
+    display: flex;
+    flex-direction: row;
+    /* flex-grow: 1; */
+}
+
+.image_changer {
+    display: flex;
+    flex-direction: row;
+    width: 50vw;
+    background-color: white;
+    height: 25vw;
+}
+
+.image_holder {
+    position: relative;
+    width: 25vw;
+    height: 100%;
+}
+
+.image_image{
+    /* position: relative; */
+    width: 100%;
+    height: 100%;
+}
+
+.image_selector{
+    width: 50%;
+    /* height: 70vw; */
+    /* background-color: blue; */
+}
+
+.selector_selection {
+    display: flex;
+    flex-direction: row;
+    width: calc(100% - 70px);
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 7vw;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+.selector_button {
+    /* display: none; */
+    position: relative;
+    width: 35px;
+    height: 35px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0 !important;
+    margin-top: 5px;
+}
+
+.button_parent {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.image_selector_buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 0.7vh;
+}
+
+.button {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    margin-right: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+    padding: 0 !important;
+}
+
+.button:hover {
+    background-color: #000000;
+    padding: 0 !important;
+}
+
+.button_selected {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #000000;
+    margin-right: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+    padding: 0 !important;
+}
+
+.button_selected:hover {
+    /* background-color: #ffffff;
+    border: 1px solid black; */
+    background-color: #000000;
+    border: 1px solid black;
+    padding: 0 !important;
+}
+
+.current_name {
+    /* margin-top: 8vh; */
+    display: flex;
+    justify-content: center;
+    font-size: 25px; /* body */
+    font-family: StudioFeixenSerif;
+
+}
+
+.zeppelin {
+    width: 25%;
+    background-color: none;
+    height: 25vw;
+}
+
+.zeppelin_image {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.location_info {
+    width: 25%;
+    background-color: white;
+    height: 25vw;
+}
+
+.location_icon_text {
+    translate: scale(0.5);
+}
+
+.location_icon {
+    margin-right: 5px;
+    translate: scale(0.5);
+    width: 9px;
+    height: 15px;
+    /* margin-bottom: 4px; */
+    /* width: 50px; */
+}
+
+.row2 {
+    display: flex;
+    flex-grow: 1;
+}
+
+.placeholder{
+    width: 25%;
+    background-color: none;
+    height: 25vw;
+}
+
+.explore_youtopia {
+    width: 50%;
+    background-color: black;
+    height: 25vw;
+    position: relative;
+}
+
+.turm_zur_katz {
+    width: 25%;
+    background-color: white;
+    height: 25vw;
+    position: relative;
+}
+
+.turm_image{
+    position: relative;
+    height: 150%;
+    width: 100%;
+    margin-top: -11vw;
+    /* margin-bottom: 100px; */
+}
+
+.row3 {
+    display: flex;
+    /* flex-grow: 1; */
+}
+
+.bw_tangible {
+    position: relative;
+
+    width: 25%;
+    background-color: black;
+    height: 25vw;
+}
+
+.tangible_image {
+    position: relative;
+    width: 100%;
+    height: 80%;
+    /* height: 25vw;
+    width: 25%; */
+    margin-top: 2.5vw;
+}
+
+.city_3D {
+    width: 75%;
+    background-color: none;
+    height: 25vw;
+}
+
+.globe {
+    /* display: grid;
+    place-items: center; */
+    /* height: 25vw; */
+    /* height: 25vw;
+    width: 50vw; */
+    /* cursor: grabbing; */
+    position: relative;
+    /* background-color: green; */
+    width: 100%;
+    height: 170%;
+    margin-top: -13vw;
+    z-index: 0;
+    /* margin-top: 5vh; */
+}
+
+
+
+
+/* @media (max-width: 768px) {
+
+}    */
+
+@media (max-width: 1300px) {
+    .scroll {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+    }
+
+    .row0{
+        width: 100%;
+    }
+
+    .timeslot {
+        width: 50vw;
+        height: 43vw;
+    }
+
+    .timeslot_parent {
+        height: 43vw;
+    }
+
+    .yt_video {
+        width: 100%;
+        height: 100%;
+    }
+
+    .timeslot_text {
+        font-size: 23px;
+    }
+
+    .exhibit {
+        width: 50vw;
+        height: 43vw;
+    }
+
+    .row1 {
+        flex-direction: column;
+        width: 50%;
+    }
+
+
+
+
+
+    .image_changer {
+        flex-direction: column;
+        height: 100vw;
+    }
+
+    .image_holder {
+        /* position: relative; */
+        /* width: 100%; */
+        /* height: 200vh; */
+        height: 50%;
+        width: 100%;
+        /* width: 100%; */
+    }
+
+    .image_selector {
+        height: 50%;
+        width: 100%;
+    }
+
+    .zeppelin {
+        width: 100%;
+        height: 25vw;
+    }
+
+    .location_info {
+        width: 100%;
+        height: 25vw;
+    }
+
+    .row2 {
+        flex-direction: column;
+        width: 50%;
+    }
+
+    .placeholder {
+        width: 100%;
+        height: 50vw;
+    }
+
+    .explore_youtopia {
+        width: 100%;
+        height: 50vw;
+    }
+
+    .turm_zur_katz {
+        width: 100%;
+        height: 50vw;
+    }
+
+    .turm_image {
+        margin-top: 10vw;
+        height: 80%;
+    }
+
+    .row3 {
+        flex-direction: column;
+        width: 50%;
+    }
+
+    .bw_tangible {
+
+        width: 100%;
+        height: 50vw;
+    }
+
+    .tangible_image {
+        width: 100%;
+        height: 80%;
+    }
+
+    .city_3D {
+        width: 100%;
+        height: 50vw;
+    }
+}
+
+@media (max-width: 768px) {
+    .row0 {
+        flex-direction: column-reverse;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .timeslot {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .timeslot_parent {
+        margin-top: 0;
+        height: 100vw;
+    }
+
+    .timeslot_text {
+        font-size: 20px;
+    }
+
+    .exhibit {
+        width: 100%;
+        height: 100vw;
+
+    }
+
+    .row1 {
+        width: 100%;
+        
+    }
+
+    .image_changer {
+        width: 100%;
+        height: 200vw;
+    }
+
+    .zeppelin {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .location_info {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .current_name {
+        font-size: 20px;
+    }
+
+    .selector_selection {
+        margin-top: 30vw;
+    }
+
+    .row2 {
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+
+    .placeholder {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .explore_youtopia {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .turm_zur_katz {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .turm_image {
+        margin-top: -150px;
+        width: 100%;
+        height: 120%;
+    }
+
+    .row3 {
+        width: 100%;
+    }
+
+    .bw_tangible {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .tangible_image {
+        margin-top: 10vw
+    }
+
+    .city_3D {
+        width: 100%;
+        height: 70vw;
+    }
+}
+

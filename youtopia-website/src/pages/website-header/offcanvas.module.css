@@ -1,0 +1,130 @@
+.menu_parent {
+    position: fixed;
+    z-index: 3000;
+}
+
+.test {
+    /* position: absolute;
+    width: 100vw !important;
+    background-color: black; */
+    overflow-y: visible;
+    /* overflow-x: hidden; */
+}
+
+.background {
+    /* position: absolute; */
+    background-color: black;
+    color: white;
+    min-width: fit-content  !important;
+    width: 50% !important;
+    height: 100%;
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    /* overflow: hidden; */
+}
+
+.menu_button {
+    background: none;
+    border: none;
+    letter-spacing: -0.19px;
+    color: #000000;
+    text-transform: uppercase;
+    opacity: 1;
+    font-size: 19px;
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    margin-top: 23px;
+    margin-left: 35px;
+    /* background-color: blue; */
+}
+
+.menu_button:hover {
+    text-decoration: underline;
+}
+
+.menu_item {
+    /* font: normal normal bold 34px/123px; */
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    font-size: 34px;
+    letter-spacing: -0.34px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    opacity: 1;
+    text-decoration: none;
+    font-style: normal;
+    margin-left: 10px;
+    margin-bottom: 25px;
+    z-index: 3000;
+
+    /* margin-right: 100px */
+}
+
+.menu_item:hover {
+    text-decoration: none;
+    color: white;
+    z-index: 3000;    
+    /* margin-right: 80px; */
+}
+
+.star {
+    font-size: 100px;
+    margin-right: 20px;
+    width: 200px;
+    background-color: blue;
+}
+
+.close_button {
+    position: relative;
+    /* color: white; */
+    /* text-decoration: none; */
+    /* border: 1.5px solid white; */
+    /* font-size: 20px; */
+    /* padding: auto; */
+    /* text-align: center; */
+    /* display: inline-block; */
+    margin: 4px 2px;
+    /* border-radius: 50%; */
+    /* background: none; */
+    width: 42px;
+    margin-right: 15px;
+    margin-top: 15px;
+    z-index: 3000;
+
+}
+
+.menu_item img {
+    margin-right: 15px;
+}
+
+@media (max-width: 1500px) {
+    .menu_item {
+        font-size: 25px;
+    }
+
+    .star {
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu_button {
+        /* font-size: 15px; */
+        margin-left: 20px;
+        padding: 0;
+        margin-top: 13px;
+    }
+
+    .background {
+        width: 100% !important;
+    }
+
+    .burger {
+        width: 80px;
+        height: 80px;
+        margin-top: -29px;
+        margin-left: -22px;
+    }
+}

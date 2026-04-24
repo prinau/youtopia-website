@@ -1,0 +1,75 @@
+.footer {
+    position: absolute;
+    /* bottom: 70px; */
+    /* bottom: 0; */
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+    min-height: 70px;
+    width: 100%;
+}
+
+.footer_left {
+    margin-left: 2vw;
+    display: flex;
+    margin-top: 10px;
+    font-family: StudioFeixenSans;
+    font-weight: 400;
+    /* font-size: 20px; */
+    font-size: calc(0.2rem + 1.3vw); /* header */
+    letter-spacing: -0.6px;
+    color: #FFFFFF;
+    /* color: #000000; */
+    opacity: 1;
+}
+
+.footer_right {
+    margin-left: auto;
+    margin-right: 1vw;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    height: fit-content;
+    align-items: center;
+    text-decoration: none;
+    font-style: normal;
+    color: white;
+    align-content: center;
+}
+
+.footer_right_link {
+    color: white;
+    text-decoration: none;
+    font-style: normal;
+    margin-right: 45px;
+    font-family: Studio-Feixen-Edgy;
+    font-weight: 700;
+    /* font-size: 24px; */
+    font-size: calc(0.2rem + 1.3vw); /* header */
+    letter-spacing: -0.24px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    opacity: 1;
+    }
+
+.footer_right_link:hover {
+    text-decoration: underline;
+    color: white;
+
+}
+
+@media (max-width: 768px) {
+    .footer_left{
+        font-size: 10px;
+    }
+
+    .footer_right_link {
+        font-size: 10px;
+    }
+
+    .footer {
+        min-height: 56px;
+        height: 56px;
+    }
+}

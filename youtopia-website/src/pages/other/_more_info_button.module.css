@@ -1,0 +1,15 @@
+.btn-darkmode {
+    background-color: "green";
+}
+
+.btn-whitemode {
+    background-color: goldenrod;
+    
+}
+
+.more_info_button {
+    position: absolute;
+    right: 33px;
+    bottom: 30px;
+    z-index: 2;
+}

@@ -1,0 +1,458 @@
+.scroll {
+    min-height: 100vh;
+    background-color: darkgrey;
+}
+
+.more_info_button {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
+.row0{
+    display: flex;
+    flex-grow: 1;
+}
+.row1{
+    display: flex;
+    flex-grow: 1;
+}
+.row2{
+    display: flex;
+    flex-grow: 1;
+}
+.row3{
+    display: flex;
+    flex-grow: 1;
+}
+
+.tangible{
+    width: 25%;
+    background-color: none;
+    height: 25vw;
+}
+
+.Tangible_image {
+    position: relative;
+    height: 80%;
+    width: 100%;
+    margin-top: 2.5vw;
+    margin-left: -10px;
+}
+
+.sphere{
+    width: 25%;
+    background-color:white;
+    height: 25vw;
+}
+
+.Sphere_image{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+ /* Podcast */
+.podcast{
+    width: 50%;
+    background-color:white;
+    height: 25vw;
+    position: relative;
+}
+
+.podcast_player {
+    position: relative;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: yellow;
+    width: 100%;
+
+}
+
+
+ /* Interaction */
+.interaction {
+    width: 50%;
+    background-color: black;
+    height: 25vw;
+    position: relative;
+}
+
+
+/* 1 OG */
+
+.image_1OG {
+    width: 50%;
+    background-color: white;
+    height: 25vw;
+}
+
+.Image1OG {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+/* Bild Zeppelin */
+.reverse_zeppelin {
+    width: 25%;
+    background-color: white;
+    height: 25vw;
+    border-bottom: 1px solid black;
+
+} 
+
+
+.ReverseZeppelin_image {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+/* Text Interaktion */
+
+.text {
+    position: relative;
+    width: 50%;
+    background-color: white;
+    height: 25vw;
+    border-bottom: 1px solid black;
+}
+
+/* Logos UNI HTWG HSM*/
+
+.universities {
+    width: 0%;
+    background-color: white;
+    height: 25vw;
+    position: relative;
+}
+
+.universities_parent {
+    position: relative;
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-left: -45px;
+    /* width: 50%; */
+}
+
+.logoUniKonstanz_image {
+    position: relative;
+    height: 5vh;
+    width: 25%;
+}
+
+.logohfmTrossingen_image {
+    position: relative;
+    height: 5vh;
+    width: 25%;
+}
+
+.HTWGLogo_image {
+    position: relative;
+    height: 5vh;
+    width: 25%;
+}
+
+/* Kontakt */
+
+.contact {
+    position: relative;
+    width: 25%;
+    background-color: black;
+    height: 25vw;
+}
+
+/* Sponsoren */
+
+.sponsors {
+    position: relative;
+    width: 100%;
+    background-color: white ;
+    height: 30vw;
+}
+
+.image_parent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.logoUniKonstanz_sponsor1_image {
+    position: relative;
+    width: 12vw;
+    /* height: 134.25px; */
+    height: 70px;
+    -webkit-filter: contrast(2) grayscale(100%); /* Safari 6.0 - 9.0 */
+    filter: contrast(2) grayscale(100%) ;
+    /* filter: grayscale(100%); */
+}
+
+.awards {
+    position: relative;
+    width: 100%;
+    background-color: none;
+    height: 25vw;
+}
+
+.awards_image {
+    position: relative;
+    width: 12vw;
+    height: 140px;
+}
+
+.HTWGLogo_sponsor2_image {
+    position: relative;
+    width: 804.4px;
+    /* height: 170px; */
+    height: 70px;
+}
+
+.logohfmTrossingen_sponsor3_image {
+    position: relative;
+    width: 300px;
+    /* height: 166.7px; */
+    height: 70px;
+}
+
+
+.logoUniKonstanz_sponsor4_image {
+    position: relative;
+    width: 300px;
+    /* height: 134.25px; */
+    height: 70px;
+
+}
+
+.HTWGLogo_sponsor5_image {
+    position: relative;
+    width: 300px;
+    /* height: 166.7px; */
+    height: 70px;
+
+}
+.logohfmTrossingen_sponsor6_image {
+    position: relative;
+    width: 804.4px;
+    /* height: 170px; */
+    height: 70px;
+
+}
+
+@media (max-width: 1600px) {
+    .sponsors {
+        height: 35vw;
+    }
+}
+
+@media (max-width: 1300px) {
+
+    .scroll1 {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+    }
+
+    .row0{
+        flex-direction: column;
+        width: 50%;
+    }
+
+    .tangible{
+        width: 100%;
+        height: 25vw;
+    }
+
+    .sphere{
+        width: 100%;
+        height: 50vw;
+    }
+
+    .podcast{
+        width: 100%;
+        height: 40vw;
+    }
+
+    .row1 {
+        flex-direction: column;
+        width: 50%;
+    }
+
+    .interaction{
+        width: 100%;
+        height: 50vw;
+    }
+
+    .image_1OG {
+        width: 100%;
+        height: 75vw;
+    }
+
+    .row2 {
+        flex-direction: column;
+        width: 50%;
+    }
+
+    .reverse_zeppelin {
+        width: 100%;
+        height: 25vw;
+        border: none;
+    }
+
+    .text {
+        width: 100%;
+        height: 75vw;
+    }
+
+    .universities_parent {
+        flex-direction: column;
+        width: 100%;
+        height: 25vw;
+        align-items: center;
+        gap: 20px;
+        margin-left: 0px;
+    }
+
+    .contact {
+        width: 100%;
+        height: 25vw;
+    }
+
+    .row3 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .awards {
+        width: 100%;
+        height: fit-content;
+    }
+
+    .sponsors {
+        width: 100%;
+        height: fit-content;
+    }
+
+    .image_parent {
+        /* flex-direction: row;
+        width: 100%;
+        height: 25vh; */
+    }
+
+}
+
+@media (max-width: 768px) {
+    .row0 {
+        width: 100%;
+    }
+
+    .tangible {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .sphere {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .podcast {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .row1 {
+        width: 100%;
+    }
+
+    .interaction {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .row2 {
+        width: 100%;
+    }
+
+    .reverse_zeppelin {
+        width: 100%;
+        height: 100vw;
+        border: none;
+    }
+
+    .universities_parent {
+        flex-direction: column;
+        width: 100%;
+        height: 30vh;
+        align-items: center;
+        gap: 20px;
+        margin-left: 0px;
+        /* width: 100%;
+        height: 100vw; */
+    }
+
+    .contact {
+        width: 100%;
+        height: 100vw;
+    }
+
+    .text {
+        width: 100%;
+        height: 150vw;
+    }
+
+    .row3 {
+        width: 100%;
+    }
+
+    .sponsors {
+        width: 100%;
+        height: fit-content;
+        margin-bottom: 50px;
+    }
+
+    .image_parent {
+        flex-direction: column;
+        width: 100%;
+        height: fit-content;
+        align-items: center;
+        gap: 50px;
+        margin-top: 50px;
+    }
+
+    .logoUniKonstanz_sponsor1_image {
+        /* width: 100%; */
+        /* height: 100vw; */
+        width: 80vw;
+        /* height: */
+    }
+
+    .awards_image {
+        width: 80vw;
+    }
+
+    .sponsors {
+        margin-bottom: 0;
+    }
+
+    .HTWGLogo_sponsor2_image {
+        /* width: 100%; */
+        /* height: 100vw; */
+        width: 80vw;
+        /* height: */
+    }
+
+    .logohfmTrossingen_sponsor6_image {
+        /* width: 100%; */
+        /* height: 100vw; */
+        width: 80vw;
+    }
+}
