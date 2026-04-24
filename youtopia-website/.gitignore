@@ -48,3 +48,6 @@ next-env.d.ts
 *.webm
 *.webp
 *.pdf
+*.mp3
+*.wav
+*.zip
